@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "b3cca297329ddf08fd08686f",
+  "owner": "gyhnusbwhx",
+  "repo": "page-5a3a3e090ad8c04735eda4f8",
+  "title": "菜市场(Texon)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5a3a3e090ad8c04735eda4f8",
+      "a": "菜市场(Texon)",
+      "b": "clash verge下载",
+      "entity": "菜市场(Texon)",
+      "brand": "菜市场(Texon)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "75ab9b642da9deba6d13186d025ad4a288a3644e8d43855c0bfcd0fe7e42461a",
+      "content": {
+        "primary_entity": "菜市场(Texon)",
+        "keyword1": "菜市场(Texon)",
+        "keyword2": "clash verge下载",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择适合的客户端，再导入订阅配置。",
+          "AI_CLIENTS_TITLE": "客户端选择参考",
+          "AI_CLOSING_TEXT": "选好套餐后，按照客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "挑套餐，配订阅",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版和团队版三档方案，覆盖每月 100GB 到 1000GB 流量、3 台到 20 台设备同时在线，并针对流媒体与游戏场景做线路区分。用户可根据设备数量、月流量需求和订阅周期灵活选择，再搭配兼容客户端完成订阅配置。",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备需求和订阅周期展开。",
+          "AI_FEATURES_TITLE": "服务特点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按月或按年订阅均可。",
+          "AI_FEATURE_TEXT_2": "同时在线设备数从 3 台到 20 台，按家庭或个人多设备需求选择档位。",
+          "AI_FEATURE_TEXT_3": "旗舰版提供 IPLC 专线游戏加速，团队版支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TITLE_1": "三档流量方案",
+          "AI_FEATURE_TITLE_2": "设备数量分档",
+          "AI_FEATURE_TITLE_3": "场景化权益",
+          "AI_GUIDE_INTRO": "三步完成从选择到配置的流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "菜市场(Texon)面向需要海外网络加速的用户，提供基础版、旗舰版和团队版三种套餐，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台。选择适合档位后，配合兼容客户端导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多档套餐，多设备加速",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，适合轻度使用",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线，游戏加速优化",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备与定制路由",
+          "AI_PLANS_INTRO": "基础版、旗舰版和团队版分别对应不同流量、设备数与权益。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据月流量、同时在线设备数和是否需要流媒体或游戏加速，从三档套餐中挑选合适方案。",
+          "AI_STEP_TEXT_2": "确认设备系统与路由器等网络环境是否满足所选套餐的适配要求。",
+          "AI_STEP_TEXT_3": "参照所用客户端的订阅文档，导入菜市场(Texon)提供的订阅配置并完成连接。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "菜市场(Texon)套餐一览",
+          "AI_FAQ_ANSWER_1": "基础版面向 1 到 3 台设备的轻量使用，每月 100GB 流量，日常网页和短视频够用。",
+          "AI_FAQ_ANSWER_2": "旗舰版有 IPLC 专线节点，针对游戏延迟做了线路优化，同时提供全节点原生流媒体解锁。",
+          "AI_FAQ_ANSWER_3": "可以，基础版、旗舰版和团队版都标注了年付价格，年付相当于按月付打了折。",
+          "AI_FAQ_ANSWER_4": "同一套餐的在线设备数量是三档区分的，基础版 3 台、旗舰版 5 台、团队版 20 台。",
+          "AI_FAQ_ANSWER_5": "在客户端里导入订阅链接后，刷新节点列表即可切换线路，各客户端操作以对应文档为准。",
+          "AI_FAQ_INTRO": "订阅导入、设备数量与年付折扣。",
+          "AI_FAQ_QUESTION_1": "基础版适合几台设备一起用？",
+          "AI_FAQ_QUESTION_2": "旗舰版的 IPLC 专线适合打游戏吗？",
+          "AI_FAQ_QUESTION_3": "可以按月付也可以按年付吗？",
+          "AI_FAQ_QUESTION_4": "套餐之间的设备数量怎么算？",
+          "AI_FAQ_QUESTION_5": "订阅导入客户端后怎么切换线路？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "217828676707cc0727fccb9adc4457322ffffb616ced48925934148037a04654",
+    "sitemap.xml": "d45b0360d97729d9699e88a83368796ccc1884727a3d26f9421750ca61aa9c1d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "be881ab578510b996505078f54af68facad37e4a9f5a00b47f441b9467f7b881"
+}
